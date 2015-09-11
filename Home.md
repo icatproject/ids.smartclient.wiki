@@ -4,4 +4,5 @@ The purpose of the IDS Smart Client is to allow large quantities of data to be t
 
 # Architecture
 
-A "personal server" runs on your machine. You issue requests to it from a command line or GUI and in the case of get requests it will bring the data back to a location within your home directory. It can be queried from the command line to find out what is happening and the GUI can poll to provide a nice status panel.
+A "personal server" runs on your machine. You issue requests to it from a command line or GUI or from TopCAT. Files are downloaded individually from an IDS and stored in a location within your home directory. The location relative to to you home directory is _smartclient/\<dns name of IDS\>/\<icat.location\>_. where icat.location is the value of the Datafile.location held in icat. It is planned to make this configurable. It is possible that two IDS instances may have files with the same value of icat.location which is why the dns name appears in the file path. The server is distributed with a GUI and, except for Windows, a CLI. Invoking the GUI or the CLI will cause the server to start up if it is not already running.
+Both the GUI (which is currently not a thing of beauty) and the CLI allow you to see how many transfers are queued. Stopping the GUI does not stop the server component.
