@@ -13,4 +13,4 @@ Both the GUI (which is currently not a thing of beauty) and the CLI allow you to
 
 # Installation
 
-It is distributed as a .deb for Debian based systems as an RPM for RedHat based and as a .exe for Windows. A .dmg is being prepared for OS X 10.10. See: http://icatproject.org/misc/smartclient/
+It is distributed as a .deb for Debian based systems as an RPM for RedHat based and as a .exe for Windows. A .dmg is being prepared for OS X 10.10. See: http://icatproject.org/misc/smartclient/ for the list of available installation packages.
